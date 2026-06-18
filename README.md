@@ -2,10 +2,31 @@
 
 ## Student Information
 
-- Name: Sejal Choudhari
-- Branch: CSE (AI)
-- Subject: Python Programming
-- Assignment: Python List Based Assignment
+**Name:** Sejal Choudhari  
+**Branch:** CSE (AI)  
+**Subject:** Python Programming  
+**Assignment Type:** Python List-Based Data Analysis Assignment
+
+---
+
+## Project Overview
+
+This repository contains 20 Python exercises based on:
+
+- Python Lists
+- Nested Lists
+- Searching
+- Sorting
+- Data Cleaning
+- Statistical Analysis
+- CSV Report Generation
+- Data Visualization using Matplotlib
+
+Each exercise includes:
+
+- Python Program (.py)
+- CSV Report (.csv)
+- Graph Visualization (.png)
 
 ---
 
@@ -38,12 +59,11 @@
 
 - List Operations
 - Nested Lists
-- Searching
-- Sorting
+- Sorting Techniques
+- Statistical Computations
 - CSV Export
-- Matplotlib Graphs
-- Statistical Analysis
-- Summary Reports
+- Matplotlib Visualization
+- Summary Report Generation
 
 ---
 
@@ -52,48 +72,41 @@
 - Python
 - CSV Module
 - Matplotlib
-- Lists & Nested Lists
+- Lists and Nested Lists
 
 ---
 
 ## Repository Structure
 
-Python_List_Assignment/
-
-├── Exercise1.py
-
-├── Exercise2.py
-
+```text
+Python_List_Assignment
+│
+├── README.md
+├── Exercise1
+├── Exercise2
+├── Exercise3
 ...
-
-├── Exercise20.py
-
-├── exercise1_report.csv
-
-├── exercise2_report.csv
-
-...
-
-├── exercise20_report.csv
-
-├── exercise1_graph.png
-
-├── exercise2_graph.png
-
-...
-
-├── exercise20_graph.png
-
-└── README.md
+├── Exercise20
+```
 
 ---
 
 ## Learning Outcomes
 
+After completing this assignment, the following concepts were implemented:
+
 - List Operations
+- Nested Lists
+- Searching and Sorting
+- Data Transformation
 - Data Cleaning
-- Data Analysis
-- Sorting Techniques
-- Statistical Computations
-- Data Visualization
+- Statistical Analysis
 - Report Generation
+- Data Visualization
+
+---
+
+## Author
+
+**Sejal Choudhari**  
+B.Tech CSE (AI)
